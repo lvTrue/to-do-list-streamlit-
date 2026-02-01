@@ -1,6 +1,9 @@
 import streamlit as st
 
 from tarefas import *
+from database import criar_banco
+
+criar_banco()
 
 # Interface
 

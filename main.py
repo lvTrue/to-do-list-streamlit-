@@ -2,9 +2,6 @@ from database import engine, Base
 from models import Tarefa
 from tarefas import add_tarefa, exibir_tarefas, editar_tarefa, deletar_tarefa, concluir_tarefa
 
-# Criação do banco
-Base.metadata.create_all(engine)
-
 # ================================================================================
 
 # Inserindo os dados

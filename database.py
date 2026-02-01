@@ -8,5 +8,7 @@ session = Session()
 
 Base = declarative_base()
 
+def criar_banco():
+    Base.metadata.create_all(engine)
 
     
