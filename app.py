@@ -81,8 +81,8 @@ if side_bar == "Lista de tarefas":
         if botao_editar:
             if id_editar and novo_titulo:
                 editar_tarefa(id_editar, novo_titulo, nova_descricao)
-                st.success("Tarefa editada com sucesso!")
                 st.rerun()
+                st.success("Tarefa editada com sucesso!")
             else:
                 st.error("Informe um ID válido e um título")
         
@@ -96,8 +96,8 @@ if side_bar == "Lista de tarefas":
         if botao_remover:
             if id_remover:
                 deletar_tarefa(id_remover)
-                st.success("Tarefa removida com sucesso!")
                 st.rerun()
+                st.success("Tarefa removida com sucesso!")
             else:
                 st.error("Tarefa não encontarda")
                 
@@ -111,8 +111,8 @@ if side_bar == "Lista de tarefas":
         if botao_concluir:
             if id_concluir:
                 concluir_tarefa(id_concluir)
-                st.success("Tarefa marcada como concluída com sucesso!")
                 st.rerun()
+                st.success("Tarefa marcada como concluída com sucesso!")
             else:
                 st.error("Tarefa não encontarda")
                 
