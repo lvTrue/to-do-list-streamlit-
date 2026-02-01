@@ -3,7 +3,7 @@ from models import Tarefa
 from tarefas import add_tarefa, exibir_tarefas, editar_tarefa, deletar_tarefa, concluir_tarefa
 
 # Criação do banco
-# Base.metadata.create_all(engine)
+Base.metadata.create_all(engine)
 
 # ================================================================================
 
@@ -39,4 +39,4 @@ exibir_tarefas()
 # deletar_tarefa(id_tarefa)
 
 # Concluir tarefa
-concluir_tarefa(2)
+concluir_tarefa()
